@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Generales */
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "roboto", sans-serif;
+    margin: 10px;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(3, 440px);
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas:
+        "header header header"
+        "intro intro intro"
+        "main main main"
+        "footer footer footer";
+    row-gap: 20px;
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+li {
+    color: #2E2416;
+}
+
+hr {
+    border-color: #2E2416;
+}
+
+a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #D4430C
+}
+
+.fondo {
+    background-color: #EDE8DF;
+    border-radius: 5px;
+}
+
+header,
+footer {
+    max-width: 1320px;
+    height: 85px;
+}
+
+main {
+    max-width: 1320px;
+    grid-area: main;
+}
+
+header .menu {
+    display: flex;
+    align-items: center;
+
+}
+
+header .menu ul {
+    display: flex;
+    list-style: none;
+    column-gap: 40px;
+    margin: 0px;
+    padding-right: 30px;
+}
+
+img {
+    border-radius: 5px;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 25px;
+    grid-area: header;
+
+}
+
+/* Intro */
+
+.intro-pm {
+    grid-area: intro;
+}
+
+.intro-pm .intro-texto {
+    padding: 25px 80px;
+
+}
+
+.intro-pm .intro-texto h1 {
+    font-size: 25px;
+    text-align: center;
+
+}
+
+.intro-pm .intro-texto h1 span {
+    color: #D4430C;
+
+}
+
+/* Proyectos */
+
+.proyecto {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+}
+
+.proyecto img {
+    width: 100%;
+}
+
+.proyecto-info {
+    padding: 10px 15px 25px 0px;
+}
+
+.proyecto-artista {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.proyecto-disco {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.proyecto-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-top: 10px;
+}
+
+.proyecto-anio {
+    background-color: #D95F1A;
+    color: #fff;
+    font-size: 15px;
+    padding: 4px 10px;
+    border-radius: 12px;
+    line-height: 1;
+}
+
+.proyecto-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+
+}
+
+.tag {
+    font-size: 15px;
+    padding: 4px 10px;
+    background-color: #DDD7CC;
+    border-radius: 12px;
+    color: #2E2416;
+}
+
+.contenedor-musica {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Footer */
+
+footer {
+    max-width: 1320px;
+    grid-area: footer;
+    text-align: center;
+    height: 85px;
+    justify-content: center;
+    padding: 20px;
+}
+
+@media (max-width: 1366px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "intro"
+            "main"
+            "footer";
+    }
+
+    .contenedor-musica {
+        grid-template-columns: 1fr;
+    }
+}
